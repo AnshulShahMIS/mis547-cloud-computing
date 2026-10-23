@@ -1,0 +1,76 @@
+about:
+  name: Anshul Shah
+  tagline: MIS Graduate Student | Cybersecurity & AI
+  phone: "(650) 796-7096"
+  email: mail4anshul@gmail.com
+  linkedin: anshulshah5
+  links:
+    - title: /in/anshulshah5
+      url: https://www.linkedin.com/in/anshulshah5/
+      icon: fab fa-linkedin
+    - title: AnshulShahMIS
+      url: https://github.com/AnshulShahMIS
+      icon: fab fa-github
+    - title: Portfolio
+      url: https://anshulshah.com/
+      icon: fas fa-globe
+  details: |
+    MIS graduate student at the University of Arizona's Eller College of Management, focused on cybersecurity and applied AI.
+
+    Currently a Forward Deployed Engineering intern at Workato, building agentic AI skills and MCP server integrations. Previously in security operations, triaging alerts across Zscaler, SentinelOne, Okta, and AirMDR. Experienced leading teams as a Scrum Master.
+
+skills:
+  - groupName: Security
+    list:
+      - AirMDR - Zscaler - ZeroFox - SentinelOne - Astrix - Okta
+      - AWS GuardDuty - SIEM Tools - Stacklet - Elastic Stack
+      - Nmap - Zenmap - Metasploit - Nessus - John the Ripper - SQLMap
+
+  - groupName: Cloud & Systems
+    list:
+      - AWS - OpenSearch - Jamf
+      - Windows - Ubuntu - Kali - macOS
+
+  - groupName: Networking
+    list:
+      - Wireshark
+      - HTTP - TCP - DNS - DHCP - SMTP - POP3 - ARP
+
+  - groupName: Programming
+    list:
+      - Python - SQL - Bash - PowerShell - R
+
+  - groupName: AI
+    list:
+      - Workato Agent Studio - Model Context Protocol (MCP) - Agentic AI
+      - Prompt Engineering - RAG/Knowledge Retrieval
+      - OpenAI ChatGPT - Anthropic Claude - Google Gemini
+
+  - groupName: Tools
+    list:
+      - Sigma - Workato - Tableau - Drupal - Figma - Jira
+      - MS Office - Google Workspace - Data Analysis
+
+interests:
+  - Cloud Security
+  - Agentic AI
+  - Threat Detection
+
+certificates:
+  - title: "Google Cybersecurity Professional"
+    subtitle: Google
+
+  - title: "SentinelOne Endpoint Protection"
+    subtitle: SentinelOne
+
+  - title: "Microsoft IT Support Specialist Specialization"
+    subtitle: Microsoft
+
+  - title: "Workato Agentic AI"
+    subtitle: Workato
+
+  - title: "Workato Gen AI & Business Ops"
+    subtitle: Workato
+
+  - title: "Workato Foundation 1 and 2"
+    subtitle: Workato

@@ -1,0 +1,19 @@
+- company: Workato Inc
+  roles:
+    - role: Forward Deployed Engineering Intern
+      tools: Workato Agent Studio, MCP, Jira
+      details: |
+        Designing and building reusable agentic AI skills in Workato Agent Studio, configuring MCP server integrations and external tool connections to deliver production-ready Genie solutions.
+        Conducting end-to-end testing of agentic AI skills, validating prompts, tool execution, outputs, and knowledge-base retrieval to improve reliability prior to customer deployment.
+        Collaborating directly with customers to gather technical requirements, troubleshoot agentic AI solutions, and align implementations with business needs.
+        Serving as Scrum Master for an 8-person pod, facilitating weekly sprint planning and backlog refinement in Jira to maintain sprint velocity and align cross-functional team priorities.
+      date: 08.2025 - Present
+
+    - role: Security Operations Intern
+      tools: AirMDR, Zscaler, SentinelOne, ZeroFox, Astrix, Okta, Sigma
+      details: |
+        Monitored and triaged 50+ weekly security alerts using AirMDR, investigating Tier 1 incidents across Zscaler, SentinelOne, ZeroFox, Astrix, and Okta while documenting response actions and reducing escalations by 15%.
+        Designed 10+ Sigma dashboards to visualize security metrics and alert trends, improving operational visibility and reducing security reporting time by 30%.
+        Supported cross-functional QA testing for Workato GO by evaluating 100+ enterprise search queries and providing structured feedback that improved result accuracy by 20% and reduced duplicate results by 15%.
+        Built an AI agent in Workato Agent Studio to monitor external sources and flag newly reported security vulnerabilities in real time, accelerating triage and reducing detection-to-response time by 10%.
+      date: 03.2025 - 07.2025

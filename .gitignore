@@ -1,0 +1,13 @@
+.env
+**/.env
+keys-temp.txt
+*.pem
+digitalocean_key*
+id_ed25519*
+.venv/
+venv/
+__pycache__/
+node_modules/
+.ipynb_checkpoints/
+mlartifacts/
+mlflow.db

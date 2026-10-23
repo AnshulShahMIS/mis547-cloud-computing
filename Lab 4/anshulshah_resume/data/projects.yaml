@@ -1,0 +1,45 @@
+projects:
+- title: "Vulnerability Assessment & Penetration Testing"
+  subtitle: "Linux and Windows environments"
+  details: |
+    Identified 13+ critical vulnerabilities across Linux and Windows systems using Nmap, Wireshark, Nessus, Metasploit, and John the Ripper.
+    Analyzed CVEs, validated exploitability, and documented remediation recommendations.
+
+- title: "Phishing URL Detection with Machine Learning"
+  subtitle: "Python, scikit-learn"
+  details: |
+    Developed and evaluated phishing URL detection models using Python and scikit-learn.
+    Applied feature selection techniques and compared five machine learning algorithms to optimize detection performance and reduce false positives.
+
+- title: "Quantitative Cyber Risk Assessment"
+  subtitle: "FAIR framework"
+  details: |
+    Performed quantitative cyber risk assessments analyzing threat frequency, vulnerability, loss magnitude, and business impact.
+    Modeled scenarios involving customer PII, cyber criminals, and privileged insiders.
+
+- title: "Cloud Infrastructure Deployment on AWS"
+  subtitle: "IAM, EC2, CloudFront"
+  details: |
+    Configured AWS IAM, EC2, CloudFront, and load balancing services to deploy cloud infrastructure.
+    Implemented identity and access management controls across the environment.
+
+- title: "Windows Active Directory Lab"
+  subtitle: "VMware vSphere"
+  details: |
+    Built a Windows Active Directory environment in VMware vSphere.
+    Configured user accounts, group policies, and access controls to simulate enterprise identity management.
+
+- title: "Network Protocol Analysis"
+  subtitle: "Wireshark"
+  details: |
+    Analyzed HTTP, TCP, DNS, DHCP, SMTP, POP3, and ARP traffic using Wireshark to investigate network communications and protocol behavior.
+
+- title: "Socket Programming Applications"
+  subtitle: "Python"
+  details: |
+    Developed Python-based HTTP and UDP client-server applications to demonstrate network communication, socket programming, and protocol functionality.
+
+- title: "Data Handling Compliance - Rio Tinto Consulting Project"
+  subtitle: "Compliance Manager"
+  details: |
+    Enforced data handling practices by verifying BitLocker encryption was enabled across all team member devices to protect sensitive project data.
