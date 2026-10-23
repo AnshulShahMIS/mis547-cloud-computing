@@ -1,4 +1,4 @@
-# Lab 1 - DigitalOcean Droplets with doctl
+# Lab 1 - Run Jupyter on a Remote VM (DigitalOcean)
 
 - Generated an SSH key pair and uploaded the public key to DigitalOcean
 - Installed and authenticated the doctl CLI
